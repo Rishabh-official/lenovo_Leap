@@ -94,7 +94,7 @@ footer{
     color:  white;
     text-align: center;
 }
-.image-container{
+/* .image-container{ */
    /* padding-top: 30px;
    display: flex;
    justify-content: center;
@@ -105,7 +105,7 @@ footer{
    /* background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRneIrcP2_8i9bxNlVrU-jWP4528KM0eWnmHg&s');
    background-position: center;
    background-size: cover; */
-}
+/* } */
 /* .features{
     background: linear-gradient(to right,rgb(87, 87, 99) , rgb(27, 27, 171));
 } */
